@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="DMSCatBreedPhase1:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/DMSCatBreedPhase1_jar</output-path>
+    <root id="archive" name="DMSCatBreedPhase1.jar">
+      <element id="module-output" name="DMSCatBreedPhase1" />
+    </root>
+  </artifact>
+</component>
